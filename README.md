@@ -10,6 +10,8 @@
 
 # 🌍 FPT HR REPORT — FIELD PRACTICAL TRAINING TRACKER
 
+[![Proprietary License](https://img.shields.io/badge/license-Proprietary-red.svg)](LICENSE)
+
 <div align="center">
 
 <a href="https://v2.visitkili.com">
